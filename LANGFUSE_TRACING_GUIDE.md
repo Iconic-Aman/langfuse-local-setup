@@ -3,6 +3,9 @@
 > **What is Langfuse?**  
 > Langfuse is an **open-source observability platform for LLM applications**. It lets you see exactly what prompts were sent to your model, what the model replied, how many tokens were used, how long it took, and the estimated cost — all in a beautiful dashboard. Think of it like Google Analytics, but for your AI chat app.
 
+
+![Langfuse Dashboard](langfuse.png)
+
 ---
 
 ## 📋 Prerequisites
